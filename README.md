@@ -218,6 +218,4 @@ The app exposes an `http_requests_total` counter at `/metrics` which Prometheus 
 
 ---
 
-## 📄 License
 
-This project is for educational purposes.
